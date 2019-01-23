@@ -1,6 +1,6 @@
 Listing the bultin providers and how to use them
 
-please read [Explainging the voodoo DSL](../Explaining-the-voodoo-DSL) first to understand the samples
+please read [Explainging the voodoo DSL](./Explaining-the-voodoo-DSL) first to understand the samples
 
 In the previous wiki entry the common properties were explained
 
@@ -37,6 +37,8 @@ a Jenkins Provider entry is automatically tranformed into a Direct Provider
 so any properties of the direct provider can also be set
 -->
 
+in some packing solutions like `curse` jenkins entries will be packages along with the zip  
+because direct downloads of non curse mods is not possible
 
 ### Direct provider
 
@@ -46,6 +48,9 @@ property     | type    | description
 -------------|---------|------------
 url          | String  | direct downloadlink (ideally no changing redirects)
 useUrlTxt    | Boolean | disabling this will cause the file to be redistributed instead of downloading from the original source (default: `true`)
+
+in some packing solutions like `curse` direct download entries will be packages along with the zip  
+because direct downloads of non curse mods is not possible
 
 ### Local Provider
 

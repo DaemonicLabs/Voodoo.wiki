@@ -1,4 +1,4 @@
-Requires having a Voodoo dev env [set up](../Setup-a-Voodoo-Development-Evironment)
+Requires having a Voodoo dev env [set up](./Setup-a-Voodoo-Development-Evironment)
 
 creating the framework for a new pack is as simple as running a single `gradle` command
 
