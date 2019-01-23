@@ -1,13 +1,16 @@
-# Setup
+Lets set up the framework for using voodoo
 
-Lets set up the framework of using voodoo
-this is still more boilerplate than i wish to use, [How to contribute](/#how-to-contribute)
-
-## gradle setup
+## Automated Setup
 
 Setting up a Voodoo project/workspace
 
 ### Easy
+
+install `idea` [IntelliJ Idea Download](https://www.jetbrains.com/idea/download)
+
+install `gradle` [Gradle Download](https://gradle.org/install/)
+
+make sure both idea and gradle are on the `PATH` and launching when invoked via commandline
 
 download `bootstrap-voodoo.jar` from [jenkins](https://jenkins.modmuss50.me/job/NikkyAI/job/DaemonicLabs/job/Voodoo/job/master/)
 
@@ -25,13 +28,9 @@ It will create a gradle project there
 It will install the gradle-wrapper if `gradle` is installed  
 and it will open the project with `idea` if IntelliJ Idea is installed  
 
-### Medium
+## Manual Setup
 
-fork [sample project](https://github.com/NikkyAI/VoodooSamples)
-
-### Manual
-
-[sample project](https://github.com/NikkyAI/VoodooSamples)
+[sample project](https://github.com/DeamonicLabs/VoodooSamples)
 
 required gradle version is **5**  
 recommended: `5.1.1`
@@ -61,7 +60,7 @@ voodoo {
 }
 ```
 
-`gradle wrapper --gradle-version 5.0 --distribution-type all`
+`gradle wrapper --gradle-version 5.1.1 --distribution-type all`
 
 sadly ou still have to add quite a bit to the pluginManagement block,
 but i think this is the most compatible solution still
