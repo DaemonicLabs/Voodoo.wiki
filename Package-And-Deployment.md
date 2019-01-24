@@ -14,9 +14,15 @@ so you may save yourself the hassle
 
 requires having deployed `sk` already
 
-requires: `multimc/$id.url.txt` pointing to the SKLauncher pack json  
-with `id` bing the modpack id
-// TODO: set this in the .voodoo.kts files
+requires the following configuration in the pack
+```kotlin
+pack {
+    multimc {
+        skPackUrl = "replace-me"
+    }
+}
+```
+with skPackUrl pointing to the SKLauncher pack json
 
 command: `pack mmc`
 
@@ -28,9 +34,15 @@ it will selfupdate the pack and `Hex`
 
 requires having deployed `sk` already
 
-requires: `multimc/$id.url.txt` pointing to the SKLauncher pack json  
-with `id` bing the modpack id
-// TODO: set this in the .voodoo.kts files
+requires the following configuration in the pack
+```kotlin
+pack {
+    multimc {
+        skPackUrl = "replace-me"
+    }
+}
+```
+with skPackUrl pointing to the SKLauncher pack json
 
 command: `pack mmc-static`
 
