@@ -33,12 +33,12 @@ and it will open the project with `idea` if IntelliJ Idea is installed
 [sample project](https://github.com/DeamonicLabs/VoodooSamples)
 
 required gradle version is **5**  
-recommended: `5.1.1`
+recommended: `5.2`
 
 `build.gradle.kts`
 ```kotlin
 plugins {
-    id("voodoo") version "0.4.5-SNAPSHOT"
+    id("voodoo") version "0.4.6-SNAPSHOT"
 }
 
 voodoo {
@@ -58,9 +58,25 @@ voodoo {
     addTask(name = "packServer", parameters = listOf("pack server"))
     addTask(name = "buildAndPackAll", parameters = listOf("build", "pack sk", "pack server", "pack mmc"))
 }
+repositories {
+    maven(url = "http://maven.modmuss50.me/") {
+        name = "modmuss50"
+    }
+    maven(url = "https://kotlin.bintray.com/kotlinx") {
+        name = "kotlinx"
+    }
+    mavenCentral()
+    jcenter()
+}
+
+dependencies {
+    implementation(group = "moe.nikky.voodoo", name = "dsl", version = "0.4.6+")
+    implementation(group = "moe.nikky.voodoo", name = "voodoo", version = "0.4.6+")
+}
+
 ```
 
-`gradle wrapper --gradle-version 5.1.1 --distribution-type all`
+`gradle wrapper --gradle-version 5.2 --distribution-type all`
 
 sadly ou still have to add quite a bit to the pluginManagement block,
 but i think this is the most compatible solution still
@@ -69,9 +85,8 @@ but i think this is the most compatible solution still
 ```kotlin
 pluginManagement {
     repositories {
-        maven(url = "https://dl.bintray.com/kotlin/kotlin-eap") { name = "Kotlin EAP" }
         maven(url = "https://kotlin.bintray.com/kotlinx") { name = "kotlinx" }
-        maven(url = "https://repo.elytradev.com") { name = "elytradev" }
+        maven(url = "http://maven.modmuss50.me/") { name = "modmuss50" }
         maven(url = "https://jitpack.io") { name = "jitpack" }
         gradlePluginPortal()
     }
