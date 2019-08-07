@@ -4,9 +4,9 @@ Currently there is 2 ways to test a pack
 
 requires multimc to be on the path and possible to invoke from commandline
 
-command: `test mmc`
+command: `${packname}_test_mmc`
 
-example: `java -jar boostra-voodoo.jar packs/cotm.voodoo.kts build - test mmc`
+example: `./gradlew cotm_build cotm_test_mmc`
 
 this will create a new instance (or update the existing test instance) in multimc  
 and launch it
